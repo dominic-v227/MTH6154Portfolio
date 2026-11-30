@@ -1,4 +1,4 @@
-# 1. Present value 
+# 1. Present value
 
 [Back to contents](../README.md)
 
@@ -14,7 +14,11 @@ $$
 $$
 
 ## My example
-An investor is considering an investment that pays £32,000 every year in perpetuity. The effective annual interest rate is 6%. Calculate the present value of the investment if the first payment is received in 8 year's time. Solution: Through calculating the perpetuity value at year 7: PV7=24,000/0.06=£400,000. Through discounting back to 7 years today, PV0=400,000/(1.06)^7=£266,149.31
+A company must pay £100,000 in 10 years. The interest rate is 5% compounded annually. It can invest in 5-year and 15-year zero coupon bonds. Find the portfolio that matches the PV and duration of the liability, and determine whether it Redington immunises the liability.
+Solution: PV of the liability = 100,000v^10 = 61,391.33, and its mean term is 10. Let A and B be the PVs invested in the 5-year and 15-year bonds:
+A+B=61,391.33
+5A+15B=613,913.3
+Through solving these 2 simultaneous equations, A=B=30,695.67. This is symmetric because 10 is exactly halfway between 5 and 15. The face values are 50,000 × 1.05⁵ = £63,814 for the 15-year bond and 50,000 × v⁵ = £39,176 for the 5-year bond. Through checking convexity, assets: 25A + 225B = 125 × 61,391.33 = 7,673,916. Liabilities: 100 × 61,391.33 = 6,139,133 and assets>liabilities, so we can achieve Redington immunisation. 
 
 ## Solved exercises
 
