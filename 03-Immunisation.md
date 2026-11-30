@@ -22,17 +22,23 @@ Through solving these 2 simultaneous equations, A=B=30,695.67. This is symmetric
 
 ## Solved exercises
 
-### Exercise 3 (from Exercise Sheet 2)
-You buy a car with a loan of 
-£12,000, to be repaid in 36 equal monthly instalments, the first one in a month’s time. The interest rate is 
-6%, compounded monthly. Calculate the monthly instalment.
-Firstly, as the interest rate is compounded monthly, you need to convert to the monthly rate. 6% is the the nominal annual rate. Knowing this, the effective monthly rate is: i=0.06/12=0.005. Therefore, the monthly discount factor= 1/1+i=\(\beta\). The present value is P=\(\beta\)+P**^2+...P**^36 which is a geometric series. P=the (first ratio- last discount monthly factor*ratio)/(1-ratio). This is equal to 12000=P((\beta\)-\(\beta\)^37)/(1-\(\beta\) To make P the subject: P=12000(1-\(\beta\))/(\(\beta\)=\(\beta\)^37) Subbing in \(\beta\)=1/1-0.005: P=£365.06=montly installment
-### Exercise 4a
-A perpetuity pays 2500
+### Exercise 1(from Exercise Sheet 3)
+
+### Exercise 6
+Let V=1/1.1 
+Let the 4-year bond have PV A and the 7-year bond have PV Bse conditions 1 and 2 to find the portfolio
+A+B=24,487.55
+4A+7B=111,107.75
+Through solving simultaenous eqautions, A=20,101.70 and B=4,385.85. As face values, that is about £29,431 of the 4-year zero and £8,547 of the 7-year bond. This is the only portfolio of the 2 bonds that satisfies both conditions 1 and 2. 
+
+Assets: 16A + 49B = 16(20,101.70) + 49(4,385.85) = 321,627.2 + 214,906.7 = 536,533.9
+
+Liabilities: 541,285.1
+Only one portfolio of 4-year and 7-year zero coupon bonds matches both the PV and the duration of the liabilities, and that portfolio has lower convexity than the liabilities. Therefore, we cannot achieve Redington immunisation.
  every year. The effective annual interest rate is 
 4%. Calculate its present value if the first payment is in one year's time
 As the first payment is received at the end of the first year, it's an ordinary perpetuity. The present value is calculated by dividing the annual payment by the effective annual interest rate through PV=C/R= £2500/0.04=£62,500. 
-### Exercise 4b
+### Exercise 
 Calculate its present value if the first payment is today
 If the first payment is today, it is received immediately. Therefore, there's an extra payment today which is immediately payed (£2500)+62,500 from 4a. So, the present value=£65000.
 ### Exercise 4c
