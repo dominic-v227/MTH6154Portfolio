@@ -3,7 +3,29 @@
 [Back to contents](../README.md)
 
 ## Summary
+Immunisation is a way of reducing the risk caused by changes in interest rates. Companies often have assets and liabilities and so if interest rates change, the present value of both can change. The aim is to structure these cash flows so that the company is less exposed to these changes.
+mmunisation needs to satisy the 3 redington conditions:
+1. **Zero-order immunisation:** The present value of assets must equal the present value of liabilities.
 
+$$
+V_A(r_0)=V_L(r_0)
+$$
+
+2. **First-order immunisation:** The effective durations of assets and liabilities must also be equal. This means their present values respond similarly to small changes in interest rates.
+
+$$
+v_A(r_0)=v_L(r_0)
+$$
+
+3. **Convexity condition:** The convexity of the assets must be greater than the convexity of the liabilities.
+
+$$
+c_A(r_0)>c_L(r_0)
+$$
+
+Convexity measures how the sensitivity of present value changes as interest rates move. 
+Immunisation can be achieved using zero-coupon bonds. These bonds make a single payment at maturity, rather than regular coupon payments.
+By choosing bonds with different maturity dates and amounts, an investor can match the present value and duration of their assets with their liabilities. The convexity condition is then checked to see whether Redington immunisation has been achieved.
 In your own words, the main ideas of the lesson. Short sentences are fine.
 
 Maths is written between dollar signs. For example `$A = P(1+i)^n$` shows
