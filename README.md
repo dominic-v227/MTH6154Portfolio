@@ -8,9 +8,9 @@ module MTH6154 Financial Mathematics I.
 | Week | Lesson | Notes | Spreadsheet |
 |---|---|---|---|
 | 1 | Interest rates | [notes](lessons/01-InterestRates.md) | [xlsx](spreadsheets/01-InterestRates.xlsx) |
-| 2 | Present value | [notes](lessons/02-PresentValue.md) | [xlsx](spreadsheets/02-PresentValue.xlsx) |
-| 3 | Immunisation | | |
-| 4 | Bonds | | |
+| 2 | Present value  | [notes](lessons/02-PresentValue.md)  | [xlsx](spreadsheets/02-PresentValue.xlsx)  |
+| 3 | Immunisation   | [notes](lessons/03-Immunisation.md)  | [xlsx](spreadsheets/03-Immunisation.xlsx)  | 
+| 4 | Bonds          | [notes](lessons/03-Immunisation.md)  | [xlsx](spreadsheets/04-Bonds.xlsx)         |                                            
 | 5 | Stochastic interest rates | | |
 | 6 | Equities and derivatives | | |
 | 8 | The arbitrage theorem | | |
