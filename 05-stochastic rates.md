@@ -32,13 +32,32 @@ Maths is written between dollar signs. For example $A = P(1+i)^n$ shows as
 𝑖
 
 My example
-A bank advertises a nominal annual interest rate of 8%, compounded quarterly. What is the effective annual interest rate? solution: The formula is reff=(1+r/n)^n-1 so using r=0.8 and n=4 in this case, (1+0.08/4)^4 -1=0.0824=8.24%
-
-.
-
+You place a deposit of £600 in 1 year's time for 1 year. The rate is R= 5% w.p. 0.6 and 2% w.p. 0.4. 
+Find how much money you will have at the end of the deposit term, and its expected value, under each of the following conventions.
+R is the continuously compounded rate, so that cash grows by a factor of Exp(R).
+You end the year with 600e^0.05=630.76 and 600e^0.02=612.12
+Expectation=600(0.4*1.020201 + 0.6*1.051271)=£623.31
+R is the effective (spot) rate, so that cash grows by a factor of Exp(1+R).
+The outcomes are £612 and £631. E=600(1+(0.4)(0.02)+(0.6)(0.05))=£622.80
 Solved exercises
-Exercise 1(from Exercise Sheet 1)
-a) Suppose you put £700 in a bank account with nominal interest rate 3%. How much money will be in the bank account three years from now if the interest is compounded annually? Using the formula A= P(1+r/n)^nt with n=1, r=0.03, t=3 and P=700, A=700(1+0.03)^3= £764.91 b) How much money will be in the bank account three years from now if the interest is compounded monthly? Using the same formula in part a, n=12 so 700(1+0.03/12)^36=£765.41 c) How much money will be in the bank account three years from now if the interest is compounded semi-annually? From the same formula, this time n=2: A=700(1+0.03/2)^6=£765.84 d) How much money will be in the bank account three years from now if the interest is compounded continuously Using a different formula in A=Pe^rt, A=700e^0.03*3=£765.92 e)Find the effective interest rates reff for each case i) reff= (1+0.03)-1=0.03 as for one year you use the formula from part a and subtract P from it and divide it all by P ii) reff=(1+0.03/12)^12 -1= 0.0304 as for one year you use the formula from part a and subtract P from it and divide it all by P iii) reff=(1+0.03/2)^2 -1= 0.0302 as for one year you use the formula from part a and subtract P from it and divide it all by P iv) (Pe^r-P)/P= e^r-1=e^0.03-1=0.0305 as the effective annual rate for continuous compounding is e^r-1 f) Suppose the inflation rate is 2%. Calculate the ‘inflation adjusted interest rate’ for each case From part a, g) Suppose interest is compounded semi-annually.How long will it take for the bank balance to grow to £1000? For this part, you need to work out the time t when the formula A= P(1+r/n)^nt=£1000 by taking logs,In(1000/700)=2tIn(1.015) t=11.98 so round up to get 12 years
+Exercise 1(from Exercise Sheet 5)
+a) You place a deposit of £P
+ in a year’s time for one year. Find how much money you will have at the end of the deposit term, and its expected value, under each of the following conventions.
+
+R is the continuously compounded rate, so that cash grows by a factor of Exp(R)
+As it is continuously compounded, you end the year with Pe^R so Pe^0.03=1.030455P (prob 0.3) and Pe^0.035=1.035620P (prob 0.7).
+Hence, the expected rate is P((0.3*1.030455)+(0.7*1.035620))=1.034070P
+b) R is the effective (spot) rate, so that cash grows by a factor of Exp(1+R)
+You end the year with either 1.03P (probability 0.3) or 1.035P (probability 0.7).
+E(P(1+R))=P(1+0.3(0.03)+0.7(0.035))=1.0335P
+As 1+R is linear in R, this equals P(1+E(R)).
+
+
+Exercise 2:
+a) Take the same random interest rate R in exercise 1 and treat it as a continuously compounded annual rate, so that over one year a deposit grows by the factor exp(R). Find expected rate=0.3(0.03)+0.7(0.035)=0.0335=3.35%
+b) exp(E(R))=e^0.0335=1.0340675
+c) E(exp(R))= 0.3e^(0.03) + 0.7e^(0.035) = 1.0340702
+d) E(exp(R)) is not the same as exp(E(R)) as e^x is convex, E(exp(R)) is greater than or equal to exp(E(R)) with equality only when $R$ is constant. So (c) is bigger than (b) with 1.0340702>1.0340675. Also, you can’t find the expected growth by plugging the expected rate into the growth formula. That shortcut works only when the growth factor is linear in R with 1+R for example.
 
 Spreadsheet
 01-InterestRates.xlsx: what it does, which cells to change and what to look at.
