@@ -10,8 +10,12 @@ Face value: the amount repaid at maturity.
 Coupon: regular interest payments.
 Maturity: when the bond is repaid.
 The price of a bond is the present value of its future cash flows. The bond price is the present value of all future coupon payments plus the final redemption payment at maturity.
-
-
+Bond prices and market interest rates move in opposite directions. When market interest rates rise, newly issued bonds offer more attractive returns, making existing bonds with lower coupon payments less valuable. Therefore as bond price lowers, a more competitive yield is achieved. On the other hand, as market rates fall, bond prices increase.
+The formula for a bond price is:
+$$
+P = \sum_{k=1}^{n} \frac{C}{(1+i)^k} + \frac{R}{(1+i)^n}
+$$
+This calculates the bond's price as the present value of all coupon payments plus the redemption payment. Above, C is coupon payment per period, R is redemption payment at maturity, n= number of coupon periods, i=yield per period and P=bond price. 
 In your own words, the main ideas of the lesson. Short sentences are fine.
 
 Maths is written between dollar signs. For example `$A = P(1+i)^n$` shows
