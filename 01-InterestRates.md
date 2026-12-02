@@ -8,6 +8,25 @@ In your own words, the main ideas of the lesson. Short sentences are fine.
 
 Maths is written between dollar signs. For example `$A = P(1+i)^n$` shows
 as $A = P(1+i)^n$, and a displayed formula uses double dollars:
+With compound interest, the interest is earned on both the original interest and accumulated interest. 
+The actual percentage increase in an investment over one year, accounting for compounding.
+The formula for compound interest is:
+$$
+FV = PV(1+r)^n
+$$
+
+
+Useful for comparing investments with different compounding frequencies.
+Continuous compounding assumes interest is compounded continuously rather than at fixed intervals.
+The formula for these continuous compounding rates is 
+$$
+FV=PVe^rt
+$$
+Also for converting continuous rates into effective annual rates, the formula is 
+$$
+EAR=e^r -1
+$$
+
 
 $$
 \left(1+\frac{i^{(m)}}{m}\right)^m = 1+i
