@@ -63,7 +63,7 @@ Calculate the price of the European put option
 C-P0=S(0)-Ke^-rT is the formula that needs to be used
 8-P0=100-105e^-0.1
  8-P0=100-95.0082
-  P0=3.01
+  £P0=3.01
   
 
 
