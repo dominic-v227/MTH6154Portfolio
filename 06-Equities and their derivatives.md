@@ -71,9 +71,9 @@ C-P0=S(0)-Ke^-rT is the formula that needs to be used
 
 ### Exercise 1 (from Exercise Sheet 6)
 Explain briefly what is meant by:
-a) A forward contract:
-b) A European call option
-c) An American put option
+a) A forward contract: it's an agreement between to parties to buy or seell and underlying asset at a predetermined price (called the strike price) on a future date.
+b) A European call option: European call option gives the buyer the right, but not the obligation, to buy an underlying asset at a predetermined price on a specified expiration date. The buyer pays a premium to purchase the option. It can only be exercised on the expiry date 
+c) An American put option: gives the buyer the right, but not the obligation, to sell an underlying asset at a predetermined price at any time up to and including the expiration date.
 
 ### Exercise 3
 Write down an expression of ‘put-call parity’ if interest is continuously-compounded.
