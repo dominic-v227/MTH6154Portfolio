@@ -3,7 +3,7 @@ Back to contents
 
 Summary
 In your own words, the main ideas of the lesson. Short sentences are fine.
-
+Sthochastic rates are interest rates that change randomly over time. Each period can have a different interest rate, affecting the accumulated value of an investment. You may ask what is the difference between deterministic and stochastic rates? The difference is that for deterministic, the interest rate is fixed e.g. 5% per year whereas for stochastic it isn't fixed. 
 Maths is written between dollar signs. For example $A = P(1+i)^n$ shows as 
 𝐴
 =
