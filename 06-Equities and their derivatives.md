@@ -8,7 +8,7 @@ The total market value of a company's shares is its
 Forward contracts are agreements between two parties to buy or sell an asset at a specified future date \(T\), for an agreed price \(F\). They are used to:
 **Hedge:** reduce exposure to future price changes.
 **Speculate:** take a position (long or short) based on expected future price movements.
-A **derivative** gets its value from an underlying asset. An option gives the buyer the right, but not the obligation, to trade at a fixed strike price \(K\).
+A derivative gets its value from an underlying asset. An option gives the buyer the right, but not the obligation, to trade at a fixed strike price \(K\).
 
 **Call:** right to buy.
 **Put:** right to sell.
