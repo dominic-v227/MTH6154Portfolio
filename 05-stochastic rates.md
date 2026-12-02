@@ -8,9 +8,29 @@ A varying interest rate model:
 Independent: one year's rate does not affect another year's rate.
 Later, identically distributed: every year's rate has the same probability distribution.
 Together, these assumptions are called i.i.d. Interest rates may be positively correlated across nearby years and their uncertainty may also increase further into the future.
+The interest rate can change each year with each year's interest rate is modelled as a random variable.
+## Growth of a single deposit ##
+
+- A deposit grows by a different random interest rate each year.
+- The accumulated value is the product of the yearly accumulation factors.
+- The expected value depends on the mean interest rate.
+- The variance also depends on the variability of interest rates.
+- Greater interest rate uncertainty leads to greater uncertainty in the final accumulated value.
+
+## Growth of regular deposits ##
+
+- Additional deposits are made at regular intervals.
+- Each new deposit is added to the existing accumulated value before interest is applied.
+- The final value depends on both the deposit amounts and the sequence of interest rates.
+- The expected accumulated value can be calculated recursively, year by year.
 If the yearly accumulation factors are i.i.d. log-normal, then Sn is log-normally distributed. 
-Tbis follows becasuse a logarithm of the product becomes a sum. \ln S_n=\sum_{i=0}^{n-1}\ln(1+R_i). sum of independent normal random variables is also normally distributed.
+This follows because a logarithm of the product becomes a sum. \ln S_n=\sum_{i=0}^{n-1}\ln(1+R_i). A sum of independent normal random variables is also normally distributed.
 In reality, interest rates may be positively correlated across nearby years. Their uncertainty may also increase further into the future.
+ Stochastic rate models are often log-normally distributed and log-normal random variable is always positive because its natural logarithm follows a normal distribution.
+- This makes the distribution useful for modelling positive accumulation factors.
+- If yearly accumulation factors are independent and log-normally distributed, their product is also log-normally distributed.
+- This allows probabilities of reaching a particular investment value to be calculated using the normal distribution.
+
 Maths is written between dollar signs. For example $A = P(1+i)^n$ shows as 
 𝐴
 =
