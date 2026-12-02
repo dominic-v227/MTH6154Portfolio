@@ -2,8 +2,48 @@ Equities and their derivatives
 [Back to contents](../README.md)
 
 ## Summary
+A share (or stock) represents a unit of ownership in a company. Shareholders own a proportion of the company and may receive dividends.
 
-In your own words, the main ideas of the lesson. Short sentences are fine.
+The total market value of a company's shares is its
+Forward contracts are agreements between two parties to buy or sell an asset at a specified future date \(T\), for an agreed price \(F\). They are used to:
+**Hedge:** reduce exposure to future price changes.
+**Speculate:** take a position (long or short) based on expected future price movements.
+A **derivative** gets its value from an underlying asset. An option gives the buyer the right, but not the obligation, to trade at a fixed strike price \(K\).
+
+**Call:** right to buy.
+**Put:** right to sell.
+**European:** exercise only at expiry.
+**American:** can exercise before expiry.
+**Put-call parity** links European call and put prices:
+
+$$
+C-P=S(0)-D(T)K
+$$
+
+The **no-arbitrage principle** means there should be no way to guarantee a profit without risk. The arbitrage theorem says either an arbitrage opportunity exists or a risk-neutral probability distribution exists, but not both.
+
+Risk-neutral probabilities are not real-world probabilities. They are chosen so that the expected profit from a fair bet is zero. For bookmaker odds \(o_i\), the implied probability is:
+
+$$
+\tilde p_i=\frac{1}{1+o_i}
+$$
+
+These probabilities must be positive and sum to one.
+
+Under risk-neutral pricing, an asset's current price equals its discounted expected future value:
+
+$$
+S(0)=D(T)\tilde{\mathbb E}[S(T)]
+$$
+
+For European options:
+
+$$
+\boxed{V(0)=D(T)\tilde{\mathbb E}[V(T)]}
+$$
+
+
+
 
 Maths is written between dollar signs. For example `$A = P(1+i)^n$` shows
 as $A = P(1+i)^n$, and a displayed formula uses double dollars:
