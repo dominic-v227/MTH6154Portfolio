@@ -1,8 +1,16 @@
-# 1. Bonds
+# 4. Bonds
 
 [Back to contents](../README.md)
 
 ## Summary
+A bond is a debt security issued by a company or government to raise money. The investor receives fixed coupon payments and there is a face value at maturity. 
+The main features are:
+Issue price: the amount paid for the bond.
+Face value: the amount repaid at maturity.
+Coupon: regular interest payments.
+Maturity: when the bond is repaid.
+The price of a bond is the present value of its future cash flows. The bond price is the present value of all future coupon payments plus the final redemption payment at maturity.
+
 
 In your own words, the main ideas of the lesson. Short sentences are fine.
 
