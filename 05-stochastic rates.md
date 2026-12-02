@@ -4,6 +4,13 @@ Back to contents
 Summary
 In your own words, the main ideas of the lesson. Short sentences are fine.
 Sthochastic rates are interest rates that change randomly over time. Each period can have a different interest rate, affecting the accumulated value of an investment. You may ask what is the difference between deterministic and stochastic rates? The difference is that for deterministic, the interest rate is fixed e.g. 5% per year whereas for stochastic it isn't fixed. 
+A varying interest rate model:
+Independent: one year's rate does not affect another year's rate.
+Later, identically distributed: every year's rate has the same probability distribution.
+Together, these assumptions are called i.i.d. Interest rates may be positively correlated across nearby years and their uncertainty may also increase further into the future.
+If the yearly accumulation factors are i.i.d. log-normal, then Sn is log-normally distributed. 
+Tbis follows becasuse a logarithm of the product becomes a sum. \ln S_n=\sum_{i=0}^{n-1}\ln(1+R_i). sum of independent normal random variables is also normally distributed.
+In reality, interest rates may be positively correlated across nearby years. Their uncertainty may also increase further into the future.
 Maths is written between dollar signs. For example $A = P(1+i)^n$ shows as 
 𝐴
 =
