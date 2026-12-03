@@ -78,7 +78,7 @@ c) An American put option: gives the buyer the right, but not the obligation, to
 ### Exercise 3
 Write down an expression of ‘put-call parity’ if interest is continuously-compounded.
 'Put-call parity' is C-P=S(0)-D(T)K
-FIr continuousky ocmpounded interst, D(T)=e^-rT so C-P=S(0)-Ke^-rT
+For continuously compounded interest, D(T)=e^-rT so C-P=S(0)-Ke^-rT
 
 ## Spreadsheet
 
