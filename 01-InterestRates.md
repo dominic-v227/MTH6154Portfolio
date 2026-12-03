@@ -57,6 +57,13 @@ e)Find the effective interest rates reff
  iii) reff=(1+0.03/2)^2 -1= 0.0302 as for one year you use the formula from part a and subtract P from it and divide it all by P
  iv) (Pe^r-P)/P= e^r-1=e^0.03-1=0.0305 as the effective annual rate for continuous compounding is e^r-1
 f) Suppose the inflation rate is 2%. Calculate the ‘inflation adjusted interest rate’ for each case 
+for a) The inflation-adjusted interest rate is
+$$
+ra=(reff-rimf)/(1+rimf)=0.980% 
+$$
+for b) ra=(reff-rimf)/(1+rimf)=1.02%
+for c) ra=(reff-rimf)/(1+rimf)=1.00%
+for d) ra=(reff-rimf)/(1+rimf)=1.03%
 From part a, 
 g) Suppose interest is compounded semi-annually.How long will it take for the bank balance to grow to £1000? 
 For this part, you need to work out the time t when the formula A= P(1+r/n)^nt=£1000  by taking logs,In(1000/700)=2tIn(1.015) t=11.98 so round up to get 12 years
