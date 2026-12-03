@@ -3,12 +3,12 @@ Back to contents
 
 Summary
 In your own words, the main ideas of the lesson. Short sentences are fine.
-Sthochastic rates are interest rates that change randomly over time. Each period can have a different interest rate, affecting the accumulated value of an investment. You may ask what is the difference between deterministic and stochastic rates? The difference is that for deterministic, the interest rate is fixed e.g. 5% per year whereas for stochastic it isn't fixed. 
+Stochastic rates are interest rates that change randomly over time. Each period can have a different interest rate, affecting the accumulated value of an investment. You may ask what is the difference between deterministic and stochastic rates? The difference is that for deterministic, the interest rate is fixed e.g. 5% per year whereas for stochastic it isn't fixed. 
 A varying interest rate model:
 Independent: one year's rate does not affect another year's rate.
 Later, identically distributed: every year's rate has the same probability distribution.
 Together, these assumptions are called i.i.d. Interest rates may be positively correlated across nearby years and their uncertainty may also increase further into the future.
-The interest rate can change each year with each year's interest rate is modelled as a random variable.
+The interest rate can change each year with each year's interest rate is modeled as a random variable.
 ## Growth of a single deposit ##
 
 - A deposit grows by a different random interest rate each year.
@@ -31,32 +31,6 @@ In reality, interest rates may be positively correlated across nearby years. The
 - If yearly accumulation factors are independent and log-normally distributed, their product is also log-normally distributed.
 - This allows probabilities of reaching a particular investment value to be calculated using the normal distribution.
 
-Maths is written between dollar signs. For example $A = P(1+i)^n$ shows as 
-𝐴
-=
-𝑃
-(
-1
-+
-𝑖
-)
-𝑛
-, and a displayed formula uses double dollars:
-
-(
-1
-+
-𝑖
-(
-𝑚
-)
-𝑚
-)
-𝑚
-=
-1
-+
-𝑖
 
 My example
 You place a deposit of £600 in 1 year's time for 1 year. The rate is R= 5% w.p. 0.6 and 2% w.p. 0.4. 
