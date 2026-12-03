@@ -70,7 +70,6 @@ Solved exercises
 Exercise 1(from Exercise Sheet 5)
 a) You place a deposit of £P
  in a year’s time for one year. Find how much money you will have at the end of the deposit term, and its expected value, under each of the following conventions.
-
 R is the continuously compounded rate, so that cash grows by a factor of Exp(R)
 As it is continuously compounded, you end the year with Pe^R so Pe^0.03=1.030455P (prob 0.3) and Pe^0.035=1.035620P (prob 0.7).
 Hence, the expected rate is P((0.3*1.030455)+(0.7*1.035620))=1.034070P
