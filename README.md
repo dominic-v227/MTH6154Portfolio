@@ -20,5 +20,5 @@ module MTH6154 Financial Mathematics I.
 
 ## AI use
 
-Write here what, if anything, you used AI tools for (e.g. "asked Copilot why
+Write here what, if anything, you used AI tools for: asked Claude to explain formulas such as the (e.g. "asked Copilot why
 my `NORM.S.DIST` formula gave an error"). Write "None" otherwise.
