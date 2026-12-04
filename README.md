@@ -20,5 +20,14 @@ module MTH6154 Financial Mathematics I.
 
 ## AI use
 
-Write here what, if anything, you used AI tools for: asked Claude to explain formulas such as the (e.g. "asked Copilot why
+Write here what, if anything, you used AI tools for: asked Claude to help explain the 3 redington conditions better and give me a better understanding of convexity. I also used Chatgpt to help me understand the formula:
+$$
+ra=(reff-rimf)/(1+rimf)
+$$
+Also, I initially found this formula confusing:
+$$
+C-P=S(0)-D(T)K
+$$ 
+Hence, I used ChatGPT to better my understanding.
+formulas such as the (e.g. "asked Copilot why
 my `NORM.S.DIST` formula gave an error"). Write "None" otherwise.
