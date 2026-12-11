@@ -46,5 +46,5 @@ Calculate its present value if the first payment is in 10 year's time
 In 10 year's time, the perpetuity has the same value as in 4a when calculated at the end of the 9th year. C/r always values a perpetuity one year before its first payment. This is due to the first pyament being received one year later so it must be discoutned 9 years back. So, PV= 62500/((1.04)^9)= £43,911.67
 ## Spreadsheet
 
-[01-InterestRates.xlsx](../spreadsheets/01-InterestRates.xlsx): what it
+[03-Immunisation.xlsx](../spreadsheets/01-InterestRates.xlsx): what it
 does, which cells to change and what to look at.
