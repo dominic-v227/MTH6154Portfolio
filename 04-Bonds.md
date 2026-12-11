@@ -45,5 +45,5 @@ Calculate the 2 year forward rate f1,3: The 2 year forward rate is the interest 
 
 ## Spreadsheet
 
-[04-Bonds.xlsx](https://qmulprod-my.sharepoint.com/:x:/r/personal/te24740_qmul_ac_uk/_layouts/15/Doc.aspx?sourcedoc=%7BC6D5E465-7296-4477-A953-FE36AED315DA%7D&file=04-Bonds%20(1).xlsx&action=default&mobileredirect=true&wdslf=myfiles-c&wdwpf=t): what it
-does, which cells to change and what to look at.
+[04-Bonds.xlsx](): With a 1.7% coupon and a 1.5% interest rate, the bond's price is £100,582, which is above its £100,000 face value because the coupon is higher than the interest rate. If you pay £100,000 for it, the yield is 1.7%, which is above 1.5%, so it's worth buying. Step 4 shows the price falling as the interest rate rises. what it
+does, which cells to change and what to look at. https://qmulprod-my.sharepoint.com/:x:/r/personal/te24740_qmul_ac_uk/_layouts/15/Doc.aspx?sourcedoc=%7BC6D5E465-7296-4477-A953-FE36AED315DA%7D&file=04-Bonds%20(1).xlsx&action=default&mobileredirect=true&wdslf=myfiles-c&wdwpf=t
