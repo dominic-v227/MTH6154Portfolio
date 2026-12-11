@@ -60,4 +60,4 @@ c) E(exp(R))= 0.3e^(0.03) + 0.7e^(0.035) = 1.0340702
 d) E(exp(R)) is not the same as exp(E(R)) as e^x is convex, E(exp(R)) is greater than or equal to exp(E(R)) with equality only when $R$ is constant. So (c) is bigger than (b) with 1.0340702>1.0340675. Also, you can’t find the expected growth by plugging the expected rate into the growth formula. That shortcut works only when the growth factor is linear in R with 1+R for example.
 
 Spreadsheet
-01-InterestRates.xlsx: what it does, which cells to change and what to look at.
+01-InterestRates.xlsx: https://docs.google.com/spreadsheets/d/1SA7Bqp2gKC5qUFQ5TmgQGQUP10bs0woM/edit?usp=sharing&ouid=114847988291294818971&rtpof=true&sd=true what it does, which cells to change and what to look at.
