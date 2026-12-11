@@ -82,5 +82,5 @@ For continuously compounded interest, D(T)=e^-rT so C-P=S(0)-Ke^-rT
 
 ## Spreadsheet
 
-[01-InterestRates.xlsx](../spreadsheets/01-InterestRates.xlsx): what it
+[06-Equitiesandtheirderivatives.xlsx](https://qmulprod-my.sharepoint.com/:x:/r/personal/te24740_qmul_ac_uk/_layouts/15/Doc.aspx?sourcedoc=%7BEFF74861-7D19-4533-B5D7-822FDB7A77B4%7D&file=06-EquitiesDerivatives%20(1).xlsx&action=default&mobileredirect=true&wdslf=myfiles-c&wdwpf=t): what it
 does, which cells to change and what to look at.
