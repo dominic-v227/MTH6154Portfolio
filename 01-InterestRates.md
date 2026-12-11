@@ -70,5 +70,5 @@ For this part, you need to work out the time t when the formula A= P(1+r/n)^nt=�
 
 ## Spreadsheet
 
-[01-InterestRates.xlsx](https://qmulprod-my.sharepoint.com/:x:/r/personal/te24740_qmul_ac_uk/_layouts/15/Doc.aspx?sourcedoc=%7BD9F17E94-AFDF-4124-A228-494E80FAEF7D%7D&file=01-InterestRates%20(5)%20(1).xlsx&action=default&mobileredirect=true&wdslf=myfiles-c&wdwpf=t) what it
-does, which cells to change and what to look at. With 18% compounded monthly, £1,000 grows to £1,195.62, so the effective rate is 19.56%, not 18%. Step 3 shows the effective rate going up the more often it's compounded. The chart in Step 4 shows simple interest growing in a straight line, while compound and continuous interest curve upwards.
+[01-InterestRates.xlsx]() what it
+does, which cells to change and what to look at. With 18% compounded monthly, £1,000 grows to £1,195.62, so the effective rate is 19.56%, not 18%. Step 3 shows the effective rate going up the more often it's compounded. The chart in Step 4 shows simple interest growing in a straight line, while compound and continuous interest curve upwards.https://qmulprod-my.sharepoint.com/:x:/r/personal/te24740_qmul_ac_uk/_layouts/15/Doc.aspx?sourcedoc=%7BD9F17E94-AFDF-4124-A228-494E80FAEF7D%7D&file=01-InterestRates%20(5)%20(1).xlsx&action=default&mobileredirect=true&wdslf=myfiles-c&wdwpf=t
