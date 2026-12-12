@@ -82,5 +82,5 @@ For continuously compounded interest, D(T)=e^-rT so C-P=S(0)-Ke^-rT
 
 ## Spreadsheet
 
-[06-Equitiesandtheirderivatives.xlsx](https://qmulprod-my.sharepoint.com/:x:/r/personal/te24740_qmul_ac_uk/_layouts/15/Doc.aspx?sourcedoc=%7BEFF74861-7D19-4533-B5D7-822FDB7A77B4%7D&file=06-EquitiesDerivatives%20(1).xlsx&action=default&mobileredirect=true&wdslf=myfiles-c&wdwpf=t): what it
-does, which cells to change and what to look at.
+[06-Equitiesandtheirderivatives.xlsx](): With a strike price of £50, the call only makes a profit if the share ends above £56, and the put only if it ends below £46. The most you can lose on either option is the premium you paid. what it
+does, which cells to change and what to look at. https://qmulprod-my.sharepoint.com/:x:/r/personal/te24740_qmul_ac_uk/_layouts/15/Doc.aspx?sourcedoc=%7BEFF74861-7D19-4533-B5D7-822FDB7A77B4%7D&file=06-EquitiesDerivatives%20(1).xlsx&action=default&mobileredirect=true&wdslf=myfiles-c&wdwpf=t
